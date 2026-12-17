@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grand Horizon Hotel | Ultra-Luxury Sanctuary</title>
+  <!-- Google Fonts for Editorial Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Link to External CSS File -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Glassmorphic Navigation Header -->
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-main">GRAND HORIZON</span>
+      <span class="logo-sub">RESORT &amp; RESIDENCES</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#suites">Suites</a>
+      <a href="#experience">Experience</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#reserve" class="btn-nav">Reserve</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Ken Burns Zoom -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">PRIVATE COASTAL SANCTUARY</p>
+      <h1>Where Timeless Elegance<br />Meets the Horizon</h1>
+      <p class="hero-desc">
+        An architectural retreat carved into sunlit cliffs, offering bespoke butler service,
+        infinity horizons, and quiet grandeur.
+      </p>
+      <div class="hero-actions">
+        <a href="#suites" class="btn-gold">Explore Suites</a>
+        <a href="#reserve" class="btn-outline">Plan Your Stay</a>
+      </div>
+    </div>
+
+    <!-- Floating Quick-Booking Bar -->
+    <form class="quick-book" action="#reserve">
+      <div class="qb-field">
+        <label for="qb-in">Check-In</label>
+        <input type="date" id="qb-in" required />
+      </div>
+      <div class="qb-field">
+        <label for="qb-out">Check-Out</label>
+        <input type="date" id="qb-out" required />
+      </div>
+      <div class="qb-field">
+        <label for="qb-guests">Guests</label>
+        <select id="qb-guests">
+          <option value="1">1 Guest</option>
+          <option value="2" selected>2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4 Guests</option>
+        </select>
+      </div>
+      <div class="qb-field">
+        <label for="qb-suite">Suite</label>
+        <select id="qb-suite">
+          <option>Oceanfront Horizon Suite</option>
+          <option>Imperial Penthouse Villa</option>
+          <option>Cliffside Pool Residence</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-gold qb-btn">Check Rates</button>
+    </form>
+  </section>
+
+  <!-- Suites Showcase -->
+  <section id="suites" class="section">
+    <div class="section-header">
+      <p class="eyebrow">ACCOMMODATIONS</p>
+      <h2>Signature Suites &amp; Villas</h2>
+      <div class="gold-divider"></div>
+    </div>
+
+    <div class="suites-grid">
+      <article class="suite-card">
+        <div class="suite-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1000&q=80"
+            alt="Oceanfront Horizon Suite"
+          />
+          <span class="price-tag">$680 <span>/ night</span></span>
+        </div>
+        <div class="suite-body">
+          <h3>Oceanfront Horizon Suite</h3>
+          <p class="suite-meta">92 m&sup2; &bull; Private Terrace &bull; Panoramic Sea View</p>
+          <p class="suite-desc">
+            Floor-to-ceiling glass walls, brushed brass accents, and a freestanding marble soaking tub
+            overlooking the turquoise bay.
+          </p>
+          <a href="#reserve" class="suite-link">Reserve Suite &rarr;</a>
+        </div>
+      </article>
+
+      <article class="suite-card">
+        <div class="suite-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80"
+            alt="Imperial Penthouse Villa"
+          />
+          <span class="price-tag">$1,250 <span>/ night</span></span>
+        </div>
+        <div class="suite-body">
+          <h3>Imperial Penthouse Villa</h3>
+          <p class="suite-meta">185 m&sup2; &bull; Private Butler &bull; Infinity Plunge Pool</p>
+          <p class="suite-desc">
+            Elevated above the coastline with curated contemporary art, private dining pavilion,
+            and direct sunset vistas.
+          </p>
+          <a href="#reserve" class="suite-link">Reserve Suite &rarr;</a>
+        </div>
+      </article>
+
+      <article class="suite-card">
+        <div class="suite-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=80"
+            alt="Cliffside Pool Residence"
+          />
+          <span class="price-tag">$940 <span>/ night</span></span>
+        </div>
+        <div class="suite-body">
+          <h3>Cliffside Pool Residence</h3>
+          <p class="suite-meta">140 m&sup2; &bull; Heated Pool &bull; Private Garden</p>
+          <p class="suite-desc">
+            Wrapped in travertine stone and cedar louvers, blending indoor serenity with an expansive
+            outdoor sanctuary.
+          </p>
+          <a href="#reserve" class="suite-link">Reserve Suite &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Editorial Split Experience -->
+  <section id="experience" class="section experience-section">
+    <div class="split-row">
+      <div class="split-img">
+        <img
+          src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80"
+          alt="Grand Horizon Spa"
+        />
+      </div>
+      <div class="split-text">
+        <p class="eyebrow">WELLNESS &amp; SANCTUARY</p>
+        <h2>The Obsidian Thermal Spa</h2>
+        <p>
+          Descend into candlelit limestone chambers featuring hydrotherapy vitality pools,
+          botanical steam suites, and bespoke holistic rituals inspired by coastal minerals.
+        </p>
+        <ul class="luxury-list">
+          <li>Private cliffside treatment pavilions</li>
+          <li>Heated saltwater infinity thalassotherapy pool</li>
+          <li>Dedicated wellness concierge</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split-row reverse">
+      <div class="split-img">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80"
+          alt="Fine Dining"
+        />
+      </div>
+      <div class="split-text">
+        <p class="eyebrow">CULINARY ARTISTRY</p>
+        <h2>L&rsquo;Aura Fine Dining</h2>
+        <p>
+          Led by our Michelin-trained culinary team, L&rsquo;Aura pairs rare vintage wines with
+          seasonal tasting menus harvested daily from the surrounding sea and estates.
+        </p>
+        <ul class="luxury-list">
+          <li>7-course twilight tasting menu</li>
+          <li>Private subterranean wine cellar</li>
+          <li>24-hour in-villa sommelier &amp; dining</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Masonry-Style Gallery -->
+  <section id="gallery" class="section">
+    <div class="section-header">
+      <p class="eyebrow">VISUAL JOURNAL</p>
+      <h2>Moments of Stillness</h2>
+      <div class="gold-divider"></div>
+    </div>
+    <div class="gallery-grid">
+      <img
+        class="gal-tall"
+        src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80"
+        alt="Infinity Pool"
+      />
+      <img
+        src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"
+        alt="Resort Exterior"
+      />
+      <img
+        src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80"
+        alt="Poolside Lounge"
+      />
+      <img
+        class="gal-wide"
+        src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1200&q=80"
+        alt="Evening Ambiance"
+      />
+    </div>
+  </section>
+
+  <!-- Guest Testimonials -->
+  <section id="reviews" class="section">
+    <div class="section-header">
+      <p class="eyebrow">GUEST IMPRESSIONS</p>
+      <h2>Voices From the Horizon</h2>
+      <div class="gold-divider"></div>
+    </div>
+    <div class="reviews-grid">
+      <blockquote class="review-card">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="quote">
+          &ldquo;Every detail felt orchestrated with effortless grace. Waking up above the clouds
+          and ocean in the Imperial Penthouse is unforgettable.&rdquo;
+        </p>
+        <cite>&mdash; Aarav Mehta, Mumbai</cite>
+      </blockquote>
+      <blockquote class="review-card">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="quote">
+          &ldquo;The architecture, the silence, and the warmth of the staff rival the finest
+          resorts in Europe and Kyoto. Truly extraordinary.&rdquo;
+        </p>
+        <cite>&mdash; Elena Rostova, Geneva</cite>
+      </blockquote>
+      <blockquote class="review-card">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="quote">
+          &ldquo;Dinner at L&rsquo;Aura under the stars followed by a twilight swim made our
+          anniversary feel cinematic.&rdquo;
+        </p>
+        <cite>&mdash; Rohan &amp; Priya Kapoor, New Delhi</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Double-Bordered Reservation Form -->
+  <section id="reserve" class="section reserve-section">
+    <div class="reserve-outer">
+      <div class="reserve-inner">
+        <div class="section-header">
+          <p class="eyebrow">RESERVATIONS</p>
+          <h2>Request Your Stay</h2>
+          <div class="gold-divider"></div>
+        </div>
+        <form class="reserve-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
